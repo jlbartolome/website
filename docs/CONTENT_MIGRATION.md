@@ -20,7 +20,7 @@ replace your newer wording with text from the old site.
 | [Biography](https://www.jonlafuentebartolome.xyz/bio) | `/bio/` | `pages/bio.md`; navigation label About |
 | [Teaching](https://www.jonlafuentebartolome.xyz/teaching) | `/teaching/` | `pages/teaching.md`, `courses/`, `workshops/` |
 | [Outreach](https://www.jonlafuentebartolome.xyz/outreach) | `/outreach/` | `pages/outreach.md`, `outreach/` |
-| [Join us](https://www.jonlafuentebartolome.xyz/join-us) | `/join-us/` | `pages/join-us.md`, `opportunities/` |
+| [Join us](https://www.jonlafuentebartolome.xyz/join-us) | `/join-us/` | `pages/join-us.md`, `opportunities/`, `fellowships/` |
 
 Content paths above are relative to `src/content/`. Identity, email, affiliation,
 profiles and menu links are in `site/main.md`. The sitemap, which lists pages for
@@ -55,6 +55,9 @@ recheck them; record a new check date whenever you verify a fact again.
 - The [DOE highlight](https://www.energy.gov/science/bes/articles/beyond-simple-electrons-twist-topological-quasiparticles-matter)
   was dated 22 October 2026 on DOE. It is included in news and outreach. Announcement
   dates are kept distinct from paper acceptance dates.
+- On 30 November 2026, the MATSUS Fall programme confirmed Jon’s oral presentation
+  in Palma on 30 October 2026, session B5.2.1-O2. [Symposium programme](https://www.nanoge.org/MATSUSFall26/program/b-fundamental-phenomena-in-halide-perovskites/program?t=6996c8d8fb89e41aa98adb92)
+  and [talk abstract](https://www.nanoge.org/proceedings/MATSUSFall26/6a3f7af84c5cc24de982739b).
 - Two source press dates were corrected against the linked articles:
   [Phys.org, 14 June 2024](https://phys.org/news/2024-06-exploring-polaron-formation-halide-perovskites.html),
   [TACC, 25 June 2024](https://tacc.utexas.edu/news/latest-news/2024/06/25/surprising-vortex-behind-new-solar-cell-and-lighting-materials/).
@@ -79,6 +82,45 @@ moving each record to its own Markdown file. Research selections reuse those rec
   **16 November 2026**. Its final citation is **npj Computational Materials 12,
   385 (2026)**, with the version of record dated **12 November 2026**. The entry
   uses the final publisher title and citation, retaining its DOI and arXiv links.
+
+## Recruitment and fellowships
+
+The owner supplied the recruitment information for thesis supervision and fellowship enquiries.
+
+The official calls were checked on **30 November 2026**. Each
+[fellowship entry](../src/content/fellowships/) links to its funder. Months from
+a past call refer to the application round, which can precede the start year.
+
+- INPhINIT publishes deadlines of 12 January 2027 for Incoming and 2 March
+  2027 for Retaining, both at 14:00 in mainland Spain. Incoming requires an
+  accredited host. For a Spanish destination the two tracks use opposite
+  thresholds for time in Spain. Retaining also requires a change of university
+  from the bachelor’s degree. [INPhINIT calls](https://lacaixafoundation.org/en/doctoral-inphinit-fellowships) and
+  [doctoral mobility rules](https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-faqs).
+- The European Commission labels the 8 September 2027 MSCA date provisional.
+  The European and Global tracks apply the mobility test to different countries.
+  [2027 timeline](https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027)
+  and [MSCA eligibility](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships).
+- Both 2026 Gobierno Vasco general calls ran from 19 June to 20 July. Check
+  registered residence and the exceptions for study away from home. The
+  postdoctoral route includes two years abroad. [Doctoral call](https://www.euskadi.eus/ayuda_subvencion/2026/predoc-berri/web01-tramite/es/)
+  and [postdoctoral call](https://www.euskadi.eus/ayuda_subvencion/2026/posdoc-nuevas-general/web01-tramite/es/).
+- EHU PIF ran from 15 June to 6 July in 2026 and required a continuous stay
+  abroad of at least three months. The EHU postdoctoral call ran from 3 to 25
+  June and required 12–24 months abroad, host endorsements and an eligible
+  scientific supervisor. [PIF rules](https://www.ehu.eus/documents/d/ikerketaren-kudeaketa/convocatoria_pif-2026_es_)
+  and [postdoctoral rules](https://www.ehu.eus/documents/d/ikerketaren-kudeaketa/convocatoria_posdoc_2026_es).
+- In the 2026 rounds, FPU candidates applied in October–November and Juan de
+  la Cierva researchers in November, ahead of the institutional deadlines.
+  Ramón Areces accepted applications from 2 September to 2 October for doctoral
+  work starting in 2027. Physics and mathematics were eligible in the life and
+  matter sciences competition. [FPU call](https://www.ciencia.gob.es/Convocatorias/2026/FPU2026.html),
+  [Juan de la Cierva call](https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-contratos-juan-cierva-2026),
+  [Areces official notice](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-28355)
+  and [Areces call rules](https://www.fundacionareces.es/recursos/doc/portal/2018/01/11/bases-tesis-ccvm-2026.pdf).
+
+Confirm the specific host unit and supervisor with the EHU research office
+before committing to an application, particularly for the Incoming tracks.
 
 ## Current images and scientific schematics
 

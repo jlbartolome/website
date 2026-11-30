@@ -27,6 +27,8 @@ const fixtures = new Map([
   ['workshops/fixture-workshop', '---\ntitle: Workflow fixture workshop\ndetail: Example location\norder: 0\n---\n\nAn optional workshop paragraph.\n'],
   ['outreach/fixture-outreach', '---\ntitle: Workflow fixture outreach\nsection: coverage\ndetail: Example publication\norder: 0\n---\n\nAn optional outreach paragraph.\n'],
   ['opportunities/fixture-opportunity', '---\ntitle: Workflow fixture opportunity\norder: 0\n---\n\nAn editable opportunity paragraph.\n'],
+  ['opportunities/fixture-postdoc', '---\ntitle: Workflow fixture postdoctoral calls\nfunding: postdoctoral\n---\n'],
+  ['fellowships/fixture-call', '---\ntitle: Workflow fixture fellowship\nstage: postdoctoral\nperiod: Example period\nhref: https://example.org/call\norder: 0\n---\n\nExample eligibility note.\n'],
   ['news/fixture-news', '---\ntitle: Workflow fixture news\ndate: "2030-01-01"\nhref: https://example.org/news\nsource: https://example.org/news\nsourceChecked: "2026-10-28"\n---\n\nAn editable news summary.\n'],
 ]);
 try {
@@ -53,6 +55,11 @@ try {
     for (const marker of markers) assert(html.includes(marker), `${route}: missing ${marker}`);
   }
   const research = await read('dist/research/index.html');
+  const join = await read('dist/join-us/index.html');
+  assert(join.includes('id="fixture-opportunity"') && join.includes('An editable opportunity paragraph.'));
+  const fellowshipSection = join.match(/<section\b[^>]*id="fixture-postdoc"[\s\S]*?<\/section>/)?.[0] || '';
+  assert.match(fellowshipSection, /<a\b[^>]*href="https:\/\/example\.org\/call"[^>]*>Workflow fixture fellowship<\/a>/);
+  assert(!fellowshipSection.includes('Example period') && !fellowshipSection.includes('Example eligibility note.'));
   assert(research.indexOf('id="fixture-theme"') < research.indexOf('id="fixture-theme-later"'), 'order field must control theme order');
   assert(research.includes('href="#fixture-theme"'), 'new theme must appear in section navigation');
   assert(research.includes('max-width:100%;height:auto'), 'Markdown images must fit the prose column');

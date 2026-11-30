@@ -9,6 +9,9 @@ keepTogether: to emergent phenomena
 researchLink:
   label: Explore the research
   href: /research/
+recruitmentLink:
+  label: Join us
+  href: /join-us/
 newsTitle: Latest updates
 newsLimit: 3
 illustration:

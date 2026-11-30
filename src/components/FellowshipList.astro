@@ -1,0 +1,16 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { byOrder } from '../lib/content';
+
+interface Props { stage: CollectionEntry<'fellowships'>['data']['stage'] }
+const { stage } = Astro.props;
+const calls = (await getCollection('fellowships', ({ data }) => !data.draft && data.stage === stage)).sort(byOrder);
+---
+{calls.length > 0 && <ul class="fellowships" role="list">
+  {calls.map(({ data }) => <li><a href={data.href}>{data.title}</a></li>)}
+</ul>}
+
+<style>
+  .fellowships { display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,30ch),1fr));column-gap:24px;list-style:none;margin:12px 0 0;padding:0 }
+  .fellowships a { display:inline-block;padding:5px 0;font-size:16px;line-height:1.6;text-wrap:balance }
+</style>

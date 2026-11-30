@@ -13,7 +13,7 @@ updates also require the publishing workflow to be active.
 
 | What you want to change | File or folder |
 |---|---|
-| Homepage heading, supporting sentence, button, news count | `src/content/pages/home.md` |
+| Homepage heading, supporting sentence, buttons, news count | `src/content/pages/home.md` |
 | Name, email, affiliation, menu links, academic profiles | `src/content/site/main.md` |
 | Biography, portrait, office and postal address | `src/content/pages/bio.md` |
 | Page titles, introductory text, section labels | `src/content/pages/` |
@@ -24,6 +24,7 @@ updates also require the publishing workflow to be active.
 | Teaching workshops and schools | `src/content/workshops/` |
 | Coverage, outreach activities and research talks | `src/content/outreach/` |
 | Join us sections | `src/content/opportunities/` |
+| Fellowship links | `src/content/fellowships/` |
 
 The website calls each group of similar files a **collection**. For repeated items
 such as papers or courses, adding a file adds an entry to the existing page;
@@ -96,7 +97,7 @@ A few formatting details matter:
 - Paragraphs go in the body for biographies, research themes, courses, Join us
   sections and news summaries. Publications, workshops and outreach entries may
   also have an optional paragraph underneath their settings.
-- Page settings in `pages/`, except `bio.md`, use the named fields only. Adding
+- Page settings in `pages/`, except `bio.md` and `join-us.md`, use the named fields only. Adding
   text below their settings will not make a new paragraph appear on the page.
 - The page already supplies its main heading. For a subheading in body text,
   start with `###`, rather than adding a second `#` heading.
@@ -175,6 +176,26 @@ status, year, citation and DOI, keeping its arXiv link. Do not add a duplicate
 entry or guess a volume or article number. See
 [the publication source notes](PUBLICATION_EVIDENCE.md) for the existing decisions,
 including INTW's year and missing preprint link.
+
+## Update recruitment and the fellowship links
+
+Edit the recruitment introduction, search description and contact button label in
+`src/content/pages/join-us.md`. The homepage button uses `recruitmentLink` in
+`src/content/pages/home.md`. The contact button reads the shared email address
+from `src/content/site/main.md`.
+
+Edit the three audience sections in `src/content/opportunities/`. The doctoral
+and postdoctoral sections each use `funding` to show the corresponding call
+links below their text.
+
+Each file in `src/content/fellowships/` supplies one programme name (`title`) and
+official link (`href`). Set `stage` to `doctoral` or `postdoctoral` and use
+`order` to position the link. Copy a file to add a programme, or set
+`draft: true` to hide it. The optional `period` and Markdown body hold
+background notes for the editor.
+
+When a new call opens, update its link and any year in its title. Record the source and date
+in the [recruitment source notes](CONTENT_MIGRATION.md#recruitment-and-fellowships).
 
 ## News, teaching and outreach
 

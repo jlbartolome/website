@@ -23,7 +23,7 @@ export async function readCollection(collection, root = 'src/content') {
   return entries;
 }
 export async function verifyContent(root = 'src/content') {
-  const folders = ['site', 'pages', 'news', 'research', 'publications', 'courses', 'workshops', 'outreach', 'opportunities'];
+  const folders = ['site', 'pages', 'news', 'research', 'publications', 'courses', 'workshops', 'outreach', 'opportunities', 'fellowships'];
   const collections = Object.fromEntries(await Promise.all(folders.map(async (folder) => [folder, await readCollection(folder, root)])));
   const publications = new Map(collections.publications.map((entry) => [entry.id, entry]));
   for (const theme of collections.research.filter(({ data }) => !data.draft)) {

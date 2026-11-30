@@ -21,7 +21,7 @@ const site = defineCollection({ loader: loader('site'), schema: z.strictObject({
 }) });
 
 const pages = defineCollection({ loader: loader('pages'), schema: ({ image }) => z.discriminatedUnion('template', [
-  z.strictObject({ template: z.literal('home'), headingLines: z.array(text).min(1), intro: text, keepTogether: text.optional(), researchLink: link, newsTitle: text, newsLimit: z.number().int().positive(),
+  z.strictObject({ template: z.literal('home'), headingLines: z.array(text).min(1), intro: text, keepTogether: text.optional(), researchLink: link, recruitmentLink: link, newsTitle: text, newsLimit: z.number().int().positive(),
     illustration: z.strictObject({ label: text, controlsLabel: text, help: text, controls: z.strictObject({ left: text, up: text, reset: text, down: text, right: text }), resetStatus: text, fallbackStatus: text }),
   }),
   z.strictObject({ template: z.literal('bio'), ...page, portrait: image().optional(), portraitAlt: text, contact: z.strictObject({ title: text, office: text, address: z.array(text).min(1) }) }),
@@ -49,6 +49,12 @@ const courses = defineCollection({ loader: loader('courses'), schema: z.strictOb
 const resource = z.strictObject({ ...ordered, title: text, detail: text, date: text.regex(/^\d{4}-\d{2}(?:-\d{2})?$/).optional(), dateLabel: text.optional(), links: z.array(link).default([]) });
 const workshops = defineCollection({ loader: loader('workshops'), schema: resource.refine((item) => !!item.date === !!item.dateLabel, 'Set date and dateLabel together.') });
 const outreach = defineCollection({ loader: loader('outreach'), schema: resource.extend({ section: text.regex(/^[a-z0-9-]+$/) }).refine((item) => !!item.date === !!item.dateLabel, 'Set date and dateLabel together.') });
-const opportunities = defineCollection({ loader: loader('opportunities'), schema: z.strictObject({ ...ordered, title: text }) });
+const stage = z.enum(['doctoral', 'postdoctoral']);
+const opportunities = defineCollection({ loader: loader('opportunities'), schema: z.strictObject({
+  ...ordered, title: text, funding: stage.optional(),
+}) });
+const fellowships = defineCollection({ loader: loader('fellowships'), schema: z.strictObject({
+  ...ordered, title: text, stage, period: text.optional(), href: z.url({ protocol: /^https$/ }),
+}) });
 
-export const collections = { site, pages, news, publications, research, courses, workshops, outreach, opportunities };
+export const collections = { site, pages, news, publications, research, courses, workshops, outreach, opportunities, fellowships };

@@ -19,6 +19,7 @@ const canonical = new URL(canonicalPath, Astro.site);
     <meta name="theme-color" content="#FFFFFF" />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <title>{title}</title>
+    <slot name="head" />
     <link rel="stylesheet" href={localUrl('fonts/fonts.css')} />
   </head>
   <body>

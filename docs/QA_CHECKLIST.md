@@ -45,8 +45,15 @@ open until you have actually checked them, and note the date when you complete a
 - [ ] Review image descriptions and captions, then try contact, email and academic profile links.
 - [ ] Repeat the relevant checks at a GitHub project address as well as at the domain root.
 
-Browser access was unavailable in the automated session. Inspecting generated files
-or still images does not complete these checks, so the boxes above remain open.
+During the **30 November 2026 recruitment review**, the homepage and Join us
+were tested in Chrome at 320, 390, 768, 1024 and 1440 pixels, both at the domain
+root and under a project subpath. The hero links cleared the figure at every
+width. Mouse drag, keyboard rotation and reset, all five buttons, emulated touch
+rotation and vertical scrolling worked. The homepage also retained its still
+image and recruitment link with JavaScript disabled, WebGL unavailable or the
+model download blocked. Keyboard navigation reached each call in reading order,
+then the email button with the address from the site settings. The full-site, physical-device and
+screen-reader checks above still need a separate review.
 
 ## Review the information
 

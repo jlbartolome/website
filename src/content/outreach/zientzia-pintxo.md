@@ -1,5 +1,6 @@
 ---
 section: activities
+draft: true
 order: 30
 title: Zientzia+Pintxo
 detail: Ondarroa

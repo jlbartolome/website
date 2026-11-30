@@ -16,6 +16,7 @@ explains the file format and gives examples.
 | `workshops/` | One file per teaching workshop or school |
 | `outreach/` | One file per coverage item, activity or talk |
 | `opportunities/` | One file per Join us section |
+| `fellowships/` | Doctoral and postdoctoral programme names and official links |
 
 To add an entry, copy another file in the same folder and give it a new lowercase
 filename with hyphens between words. Keep it directly in that folder. Change its
