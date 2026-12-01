@@ -76,8 +76,10 @@ moving each record to its own Markdown file. Research selections reuse those rec
 
 - INTW's journal year is **2026**. Its old arXiv target belonged to the polarons
   review and is omitted. A verified INTW preprint URL remains unknown; do not guess.
-- The polarons review and Watching Polarons retain acceptance notes; recheck their
-  publisher records for final journal citations before launch.
+- The polarons review retains its acceptance note. Recheck its publisher record
+  for the final journal citation before launch.
+- Watching Polarons Form in Real Time was published online on **1 December 2026**.
+  The final citation was verified that day. [Publisher’s Crossref record](https://api.crossref.org/works/10.1103/k3ng-gm5v)
 - Extreme-Band-Gap was rechecked against the owner-supplied Nature record on
   **16 November 2026**. Its final citation is **npj Computational Materials 12,
   385 (2026)**, with the version of record dated **12 November 2026**. The entry

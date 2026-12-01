@@ -8,11 +8,11 @@ authors:
   - Feliciano Giustino
   - Fabio Caruso
 year: 2026
-status: preprint
+status: published
 arxiv: https://doi.org/10.48550/arXiv.2601.21810
-citation: Preprint (2026); accepted in Physical Review Letters, 22 October 2026.
+citation: Phys. Rev. Lett. 137, 236401 (2026)
 doi: https://doi.org/10.1103/k3ng-gm5v
-source: https://journals.aps.org/prl/accepted/10.1103/k3ng-gm5v
-sourceChecked: '2026-10-26'
+source: https://api.crossref.org/works/10.1103/k3ng-gm5v
+sourceChecked: '2026-12-01'
 order: 10
 ---

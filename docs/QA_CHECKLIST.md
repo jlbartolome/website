@@ -58,8 +58,10 @@ screen-reader checks above still need a separate review.
 ## Review the information
 
 - [ ] Read the current text, affiliation, postal address and news.
-- [ ] Recheck DOI, arXiv and profile links. Check whether final journal citations
-  are available for the two accepted preprints.
+- [ ] Recheck DOI, arXiv and profile links. Check whether the polarons review
+  has a final journal citation.
+- [x] Watching Polarons Form in Real Time was verified on 1 December 2026 as
+  Phys. Rev. Lett. 137, 236401 (2026). [Publisher’s Crossref record](https://api.crossref.org/works/10.1103/k3ng-gm5v)
 - [x] Extreme-Band-Gap's final publisher title and citation, npj Computational
   Materials 12, 385 (2026), were verified against Nature on 16 November 2026.
 - [x] INTW uses the verified year 2026. The incorrect arXiv link to the review has

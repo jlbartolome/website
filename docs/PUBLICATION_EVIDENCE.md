@@ -26,7 +26,7 @@ those fields when you verify a record again.
 |---|---|---|---|
 | `polarons-first-principles` | [RMP accepted paper](https://journals.aps.org/rmp/accepted/10.1103/pkz4-pqhv) | [2512.06176](https://arxiv.org/abs/2512.06176) | Posted 5 Dec 2025; accepted 19 Aug 2026. Retained as preprint with explicit acceptance citation and publisher DOI. |
 | `extreme-band-gap` | [npj Computational Materials](https://www.nature.com/articles/s41524-026-02173-z) · [DOI](https://doi.org/10.1038/s41524-026-02173-z) | [2506.07284](https://arxiv.org/abs/2506.07284) | Rechecked 16 Nov 2026: npj Computational Materials 12, 385 (2026); 11 authors match. Published 21 Jul 2026; version of record 12 Nov 2026. Final publisher title and citation used; DOI and arXiv retained. |
-| `watching-polarons` | [PRL accepted paper](https://journals.aps.org/prl/accepted/10.1103/k3ng-gm5v) | [2601.21810](https://arxiv.org/abs/2601.21810) | Posted 29 Jan 2026; accepted 22 Oct 2026. Retained as preprint with explicit acceptance citation and publisher DOI. |
+| `watching-polarons` | [PRL article](https://doi.org/10.1103/k3ng-gm5v) · [Crossref record](https://api.crossref.org/works/10.1103/k3ng-gm5v) | [2601.21810](https://arxiv.org/abs/2601.21810) | Published online 1 Dec 2026 in Phys. Rev. Lett. 137, 236401 (2026). The publisher’s Crossref record confirmed the title, all six authors in order and the citation on that date. |
 | `supercell-polaron-comparison` | [10.1063/5.0308039](https://doi.org/10.1063/5.0308039) | [2511.01764](https://arxiv.org/abs/2511.01764) | J. Chem. Phys. 164, 064102 (2026); four authors verified. |
 | `symmetry-protected-polarons` | [10.1073/pnas.2514647123](https://doi.org/10.1073/pnas.2514647123) | [2601.17235](https://arxiv.org/abs/2601.17235) | PNAS 123, e2514647123 (2026); three authors verified. |
 | `intw` | [10.1016/j.cpc.2025.109991](https://doi.org/10.1016/j.cpc.2025.109991) | Omitted: source target belongs to another paper | CPC 320, 109991 (2026); five authors verified. See discrepancy decision below. |
@@ -67,12 +67,9 @@ is a code dataset, not an arXiv substitute.
 - EPW's arXiv v1 lists 16 authors; the journal and Crossref list 19, matching the
   current website. The final published list includes Jae-Mo Lihm, Hitoshi Mori and
   Sabyasachi Tiwari in their published positions. The journal list is retained.
-- The two APS acceptance pages establish acceptance, but do not provide a final
-  journal volume/article citation in the retrieved record. These entries remain
-  in the preprint collection, with their acceptance explicitly displayed. They
-  must not be described as unreviewed, nor as final published articles. Their
-  collection year remains the initial arXiv posting year; the citation gives the
-  2026 acceptance date. Recheck the DOI at launch for a version of record.
+- The polarons review remains in Preprints under its 2025 arXiv posting year.
+  Its citation gives the 2026 acceptance date. Recheck its DOI at launch for
+  the final journal citation.
 - Journal-author spelling and initials follow publisher-deposited metadata.
   Preprint authors follow the existing website and matching arXiv author order.
   For Extreme-Band-Gap, arXiv renders Jon's surname without the joining hyphen;
